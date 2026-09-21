@@ -53,7 +53,7 @@ For most decisions, the PGB operates by [lazy consensus](https://community.apach
 ## Technical Steering Committees
 
 * Governance of the NIEM Business Architecture Committee TSC can be found in the [NBAC repository](https://github.com/niemopen/nbac-admin/tree/main/documents).
-* Governance of the NIEM Technical Architecture Committee TSC can be found at [GOVERNANCE-NTAC](https://github.com/niemopen/ntac-admin/blob/main/GOVERNANCE-NTAC.md))
+* Governance of the NIEM Technical Architecture Committee TSC can be found at [GOVERNANCE-NTAC](https://github.com/niemopen/ntac-admin/blob/main/GOVERNANCE-NTAC.md).
 
 ### Recall Procedure
 
